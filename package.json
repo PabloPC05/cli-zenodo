@@ -1,0 +1,21 @@
+{
+  "name": "cli-zenodo",
+  "version": "1.0.0",
+  "description": "CLI sin dependencias para tus depósitos de Zenodo, hablando con su API REST",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "zenodo": "src/zenodo.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
